@@ -1,0 +1,14 @@
+{
+  "name": "filesure-company-story",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Turn any company's filings JSON into a clear, audit-ready company story for business owners, CAs, and lawyers.",
+  "scripts": {
+    "test": "node tests/run-tests.js",
+    "preview": "node scripts/preview.js",
+    "serve": "npx --yes serve -l 4173 ."
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
